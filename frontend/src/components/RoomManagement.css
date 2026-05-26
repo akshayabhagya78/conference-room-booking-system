@@ -1,0 +1,560 @@
+/* Room Management Container */
+.room-management-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 2rem 1.5rem;
+}
+
+.room-management-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    animation: slideUp 0.3s ease-out;
+}
+
+.room-management-header h1 {
+    color: white;
+    font-size: 2.5rem;
+    margin: 0 0 0.5rem 0;
+    font-weight: 700;
+}
+
+.room-management-header p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Access Denied */
+.access-denied {
+    max-width: 600px;
+    margin: 3rem auto;
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.access-denied h2 {
+    color: #ff4444;
+    font-size: 1.8rem;
+    margin: 0 0 1rem 0;
+}
+
+.access-denied p {
+    color: #666;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Content Layout */
+.room-management-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.form-section,
+.list-section {
+    animation: slideUp 0.3s ease-out;
+}
+
+/* Room Form Container */
+.room-form-container {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 10px 20px rgba(102, 126, 234, 0.1);
+}
+
+.room-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.room-form h2 {
+    color: #333;
+    font-size: 1.5rem;
+    margin: 0 0 1.5rem 0;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="number"]:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    font-family: inherit;
+}
+
+.form-group input:disabled,
+.form-group textarea:disabled {
+    background-color: #f5f5f5;
+    color: #999;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+/* Amenities Grid */
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+}
+
+.amenity-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.amenity-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #667eea;
+}
+
+.amenity-item label {
+    margin: 0;
+    cursor: pointer;
+    font-weight: normal;
+    color: #555;
+}
+
+/* Checkbox Label */
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    font-weight: normal !important;
+    color: #555;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #667eea;
+}
+
+/* Form Error */
+.form-error {
+    background-color: #ffe6e6;
+    border: 2px solid #ff4444;
+    color: #d32f2f;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.form-error span {
+    font-weight: 500;
+}
+
+/* Form Buttons */
+.form-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+}
+
+.btn-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.btn-secondary {
+    background-color: #ddd;
+    color: #333;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-secondary:hover:not(:disabled) {
+    background-color: #ccc;
+}
+
+.btn-secondary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Add Room Button */
+.btn-add-room {
+    margin-bottom: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.btn-add-room:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+}
+
+/* Room List Container */
+.room-list-container {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 10px 20px rgba(102, 126, 234, 0.1);
+}
+
+.room-list-container h2 {
+    color: #333;
+    font-size: 1.5rem;
+    margin: 0 0 1.5rem 0;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    text-align: center;
+    padding: 2rem;
+    color: #667eea;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.empty-state h3 {
+    color: #999;
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.empty-state p {
+    color: #bbb;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+/* Table Wrapper */
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+.room-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.room-table thead {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #ddd;
+}
+
+.room-table th {
+    padding: 1rem;
+    text-align: left;
+    color: #333;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.room-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.room-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.room-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.room-name {
+    font-weight: 600;
+    color: #333;
+}
+
+.room-name small {
+    display: block;
+    color: #999;
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+}
+
+/* Amenities Tags */
+.amenities-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.amenity-tag {
+    background-color: #e3f2fd;
+    color: #1976d2;
+    padding: 0.25rem 0.75rem;
+    border-radius: 16px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.no-amenities {
+    color: #999;
+    font-style: italic;
+}
+
+/* Status Badges */
+.status {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 16px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status.available {
+    background-color: #c8e6c9;
+    color: #2e7d32;
+}
+
+.status.unavailable {
+    background-color: #ffcdd2;
+    color: #c62828;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.btn-edit,
+.btn-delete {
+    padding: 0.5rem 0.75rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.btn-edit {
+    background-color: #bbdefb;
+    color: #1565c0;
+}
+
+.btn-edit:hover {
+    background-color: #90caf9;
+    transform: translateY(-1px);
+}
+
+.btn-delete {
+    background-color: #ffcdd2;
+    color: #c62828;
+}
+
+.btn-delete:hover {
+    background-color: #ef9a9a;
+    transform: translateY(-1px);
+}
+
+/* Alert Messages */
+.alert {
+    padding: 1rem 1.5rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: slideDown 0.3s ease-out;
+}
+
+.alert-error {
+    background-color: #ffe6e6;
+    border: 2px solid #ff4444;
+    color: #d32f2f;
+}
+
+.alert-success {
+    background-color: #e6ffe6;
+    border: 2px solid #44ff44;
+    color: #2e7d32;
+}
+
+.alert button {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: inherit;
+    padding: 0;
+}
+
+/* Animations */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .room-management-container {
+        padding: 1rem;
+    }
+
+    .room-management-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .form-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .room-form-container,
+    .room-list-container {
+        padding: 1.5rem;
+    }
+
+    .room-table {
+        font-size: 0.8rem;
+    }
+
+    .room-table th,
+    .room-table td {
+        padding: 0.75rem 0.5rem;
+    }
+
+    .amenities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .btn-edit,
+    .btn-delete {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .room-management-container {
+        padding: 0.75rem;
+    }
+
+    .room-management-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .room-form-container,
+    .room-list-container {
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    .room-table {
+        font-size: 0.75rem;
+    }
+
+    .room-table th,
+    .room-table td {
+        padding: 0.5rem;
+    }
+
+    .room-name {
+        font-size: 0.8rem;
+    }
+
+    .room-name small {
+        display: none;
+    }
+
+    .amenity-tag {
+        font-size: 0.7rem;
+    }
+}
